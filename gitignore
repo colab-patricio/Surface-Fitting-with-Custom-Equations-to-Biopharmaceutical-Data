@@ -1,0 +1,37 @@
+# --- MATLAB -----------------------------------------------------------
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.mlappinstall
+*.mltbx
+*.slxc
+slprj/
+sccprj/
+codegen/
+*.mat
+
+# MATLAB session and editor state
+matlab.settings
+*.prj.autosave
+resources/project/
+.SimulinkProject/
+
+# --- Generated output -------------------------------------------------
+# Figures and reports produced by a run; regenerate them instead of
+# committing them.
+figures/
+output/
+*.png
+*.pdf
+*.eps
+*.fig
+*.svg
+
+# --- Editors and OS ---------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

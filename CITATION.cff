@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+title: GrecoSurfaceFit
+message: >-
+  If you use this software, please cite it using the metadata
+  below, together with the original study by Kern et al. (2004).
+type: software
+authors:
+  - given-names: 'ALEXANDRE'
+    family-names: 'DE OLIVEIRA TINOCO PATRICIO'
+    orcid: 'https://orcid.org/0009-0008-7280-4725'
+    affiliation: 'UNIVERSIDADE SALGADO DE OLIVEIRA'
+repository-code: 'https://github.com/colab-patricio/Surface-Fitting-with-Custom-Equations-to-Biopharmaceutical-Data'
+abstract: >-
+  MATLAB implementation of the Greco interaction model for
+  propofol-remifentanil pharmacodynamic response surfaces. Fits four
+  surrogate effect measures by nonlinear least squares (continuous
+  endpoints) and Bernoulli maximum likelihood (binary endpoints), tests
+  synergy by likelihood ratio against the additive model, brackets the
+  interaction term by profile likelihood, and draws surface, isobole,
+  collapsed-response and residual diagnostics. Requires base MATLAB only.
+keywords:
+  - pharmacodynamics
+  - drug interaction
+  - response surface
+  - Greco model
+  - isobologram
+  - propofol
+  - remifentanil
+  - anaesthesia
+  - profile likelihood
+  - MATLAB
+license: MIT
+version: 0.1.0
+date-released: '2026-08-15'
+references:
+  - type: article
+    authors:
+      - family-names: Kern
+        given-names: S. E.
+      - family-names: Xie
+        given-names: G.
+      - family-names: White
+        given-names: J. L.
+      - family-names: Egan
+        given-names: T. D.
+    title: >-
+      Opioid-hypnotic synergy: a response surface analysis of
+      propofol-remifentanil pharmacodynamic interaction in volunteers
+    journal: Anesthesiology
+    year: 2004
+    volume: 100
+    issue: 6
+    start: 1373
+    end: 1381
